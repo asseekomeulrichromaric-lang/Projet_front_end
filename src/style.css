@@ -1,0 +1,42 @@
+body {
+  font-family: Arial;
+  background-color: #3d7a9c;
+}
+
+.container {
+  width: 350px;
+  margin: 80px auto;
+  background: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dashboard {
+  margin-top: 20px;
+  padding: 10px;
+  background: #eee;
+  border-radius: 8px;
+}
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+}

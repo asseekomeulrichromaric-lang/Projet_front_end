@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Formulaire</h1>
+
+    <!-- Formulaire -->
+    <div class="form">
+      <input type="text" id="nom" placeholder="Votre nom">
+      <input type="number" id="age" placeholder="Votre âge">
+      <button id="btn">Générer</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+      <p><strong>Nom :</strong> <span id="d-nom">-</span></p>
+      <p><strong>Âge :</strong> <span id="d-age">-</span></p>
+      <p><strong>Statut :</strong> <span id="d-statut">-</span></p>
+      <p id="message"></p>
+    </div>
+
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
